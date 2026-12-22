@@ -39,7 +39,7 @@
 
         nixfleet = pkgs.stdenv.mkDerivation rec {
           pname = "nixfleet";
-          version = "0.1.5"; # nixfleet
+          version = "0.2.0"; # nixfleet
 
           src =
             let
@@ -48,25 +48,25 @@
                   if pkgs.stdenv.isAarch64 then
                     {
                       url = "https://github.com/zach-source/nix-fleet/releases/download/v${version}/nixfleet-darwin-arm64.tar.gz";
-                      sha256 = "ec06100a2391a90dc3f23954612538be21f83c171d9cbaebfd66e13aff040e8e"; # darwin-arm64
+                      sha256 = "f3ef0def5a3388f53429c2dad93b5545c13f1285639abf6c8b54e20474a8115d"; # darwin-arm64
                       binaryName = "nixfleet-darwin-arm64";
                     }
                   else
                     {
                       url = "https://github.com/zach-source/nix-fleet/releases/download/v${version}/nixfleet-darwin-amd64.tar.gz";
-                      sha256 = "565cd04f9c8f29b36f96cfde82606ba129b240c9cde6d756dd55098eb25f7d42"; # darwin-amd64
+                      sha256 = "53501032937fba58e9f44d8349ec66e8a0eb04b04c62cb481ed1d2ce61db4eb3"; # darwin-amd64
                       binaryName = "nixfleet-darwin-amd64";
                     }
                 else if pkgs.stdenv.isAarch64 then
                   {
                     url = "https://github.com/zach-source/nix-fleet/releases/download/v${version}/nixfleet-linux-arm64.tar.gz";
-                    sha256 = "9577c7b0032f0ee66ab72a15cc3ed061c0bb248f1ff438f8819969f63532ed6c"; # linux-arm64
+                    sha256 = "6c239740dd0102b3154a51453a5c5d8123b529dec414f057fa258f6012d9b08b"; # linux-arm64
                     binaryName = "nixfleet-linux-arm64";
                   }
                 else
                   {
                     url = "https://github.com/zach-source/nix-fleet/releases/download/v${version}/nixfleet-linux-amd64.tar.gz";
-                    sha256 = "24e1c3f50be0b1452d16aadb14ae816a9b4bbd24d94cd2b72ac0a0323d5c65cb"; # linux-amd64
+                    sha256 = "59514b89c581feece1b12d73af24234207973628a32e06548050d000f26509a2"; # linux-amd64
                     binaryName = "nixfleet-linux-amd64";
                   };
             in
@@ -118,25 +118,25 @@
                   if pkgs.stdenv.isAarch64 then
                     {
                       url = "https://github.com/zach-source/claude-mon/releases/download/v${version}/claude-mon-darwin-arm64.tar.gz";
-                      sha256 = "0000000000000000000000000000000000000000000000000000000000000000"; # darwin-arm64 # claude-mon
+                      sha256 = "f3ef0def5a3388f53429c2dad93b5545c13f1285639abf6c8b54e20474a8115d"; # darwin-arm64 # claude-mon
                       binaryName = "claude-mon-darwin-arm64";
                     }
                   else
                     {
                       url = "https://github.com/zach-source/claude-mon/releases/download/v${version}/claude-mon-darwin-amd64.tar.gz";
-                      sha256 = "0000000000000000000000000000000000000000000000000000000000000000"; # darwin-amd64 # claude-mon
+                      sha256 = "53501032937fba58e9f44d8349ec66e8a0eb04b04c62cb481ed1d2ce61db4eb3"; # darwin-amd64 # claude-mon
                       binaryName = "claude-mon-darwin-amd64";
                     }
                 else if pkgs.stdenv.isAarch64 then
                   {
                     url = "https://github.com/zach-source/claude-mon/releases/download/v${version}/claude-mon-linux-arm64.tar.gz";
-                    sha256 = "0000000000000000000000000000000000000000000000000000000000000000"; # linux-arm64 # claude-mon
+                    sha256 = "6c239740dd0102b3154a51453a5c5d8123b529dec414f057fa258f6012d9b08b"; # linux-arm64 # claude-mon
                     binaryName = "claude-mon-linux-arm64";
                   }
                 else
                   {
                     url = "https://github.com/zach-source/claude-mon/releases/download/v${version}/claude-mon-linux-amd64.tar.gz";
-                    sha256 = "0000000000000000000000000000000000000000000000000000000000000000"; # linux-amd64 # claude-mon
+                    sha256 = "59514b89c581feece1b12d73af24234207973628a32e06548050d000f26509a2"; # linux-amd64 # claude-mon
                     binaryName = "claude-mon-linux-amd64";
                   };
             in
